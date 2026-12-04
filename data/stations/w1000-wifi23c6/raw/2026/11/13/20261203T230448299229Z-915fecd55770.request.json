@@ -1,0 +1,19 @@
+{
+  "endpoint": "https://api.ecowitt.net/api/v3/device/history",
+  "station_id": "w1000-wifi23c6",
+  "fetched_utc": "2026-12-03T23:04:48Z",
+  "start_utc_inclusive": "2026-11-13T00:00:00Z",
+  "end_utc_exclusive": "2026-11-14T00:00:00Z",
+  "cycle": "5min",
+  "sha256": "915fecd5577001cdb897022f1195ff54458dee6bcf31f058b2f21c051aef670c",
+  "raw_file": "raw/2026/11/13/20261203T230448299229Z-915fecd55770.json",
+  "field_selection": "battery,indoor,outdoor,pm25_ch1,pressure,rainfall,rainfall_piezo,soil_ch1,soil_ch2,soil_ch3,soil_ch4,soil_ch5,soil_ch6,soil_ch7,soil_ch8,solar_and_uvi,temp_and_humidity_ch1,temp_and_humidity_ch2,temp_and_humidity_ch3,temp_and_humidity_ch4,temp_and_humidity_ch5,temp_and_humidity_ch6,temp_and_humidity_ch7,temp_and_humidity_ch8,temp_ch1,temp_ch2,wind",
+  "archive_complete": true,
+  "units_requested": {
+    "temperature": "degC",
+    "pressure": "hPa",
+    "wind_speed": "m/s",
+    "rainfall": "mm"
+  },
+  "rows_received": 14112
+}

@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://api.ecowitt.net/api/v3/device/callbacks",
+  "station_id": "e-forest-one",
+  "fetched_utc": "2026-12-03T23:11:33Z",
+  "sha256": "34f837163f9f5246ec73958c12fa1c468dca9e1c90c20a88f2de1ef779244f87",
+  "raw_file": "raw/2026/12/03/20261203T231133369248Z-34f837163f9f.callbacks.json"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "imported_release": "data-20261203T232512Z-47224940454-1",
+  "stations_config": {
+    "schema_version": 1,
+    "stations": [
+      {
+        "id": "e-forest-one",
+        "name": "E-Forest One",
+        "enabled": true,
+        "fields": "all"
+      },
+      {
+        "id": "ws3900a-michelbach",
+        "name": "WS3900A-Michelbach",
+        "enabled": true,
+        "fields": "all"
+      },
+      {
+        "id": "langendorf-25b",
+        "name": "Langendorf 25B",
+        "enabled": true,
+        "fields": "all"
+      },
+      {
+        "id": "w1000-wifi23c6",
+        "name": "W1000-WIFI23C6",
+        "enabled": true,
+        "fields": "all"
+      }
+    ]
+  },
+  "updated_utc": "2026-12-04T00:40:41Z",
+  "source_repository": "gisma/ecowitt-datenhub",
+  "source_commit": "8d1598276f5ba4f2383db18b9166415fd1bc4577"
+}

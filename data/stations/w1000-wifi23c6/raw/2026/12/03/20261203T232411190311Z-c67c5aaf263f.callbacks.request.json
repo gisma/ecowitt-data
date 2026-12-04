@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://api.ecowitt.net/api/v3/device/callbacks",
+  "station_id": "w1000-wifi23c6",
+  "fetched_utc": "2026-12-03T23:24:11Z",
+  "sha256": "c67c5aaf263f8bec81c3da612d1270bf4c962ce40b8ca26f49f1907f015597a6",
+  "raw_file": "raw/2026/12/03/20261203T232411190311Z-c67c5aaf263f.callbacks.json"
+}

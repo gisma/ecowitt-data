@@ -1,0 +1,19 @@
+{
+  "endpoint": "https://api.ecowitt.net/api/v3/device/history",
+  "station_id": "langendorf-25b",
+  "fetched_utc": "2026-12-03T23:19:13Z",
+  "start_utc_inclusive": "2026-04-16T00:00:00Z",
+  "end_utc_exclusive": "2026-04-23T00:00:00Z",
+  "cycle": "30min",
+  "sha256": "d104c98ff6df6a86b4b6212e8dd64fb5285520485d9317a7913e087301f3b0c6",
+  "raw_file": "raw/2026/04/16/20261203T231913096399Z-d104c98ff6df.json",
+  "field_selection": "battery,indoor,outdoor,pressure,rainfall,soil_ch1,soil_ch2,soil_ch3,soil_ch4,soil_ch5,solar_and_uvi,temp_and_humidity_ch1,temp_and_humidity_ch2,temp_and_humidity_ch3,temp_and_humidity_ch4,temp_and_humidity_ch5,temp_and_humidity_ch6,temp_and_humidity_ch7,temp_and_humidity_ch8,temp_ch1,temp_ch2,wind",
+  "archive_complete": true,
+  "units_requested": {
+    "temperature": "degC",
+    "pressure": "hPa",
+    "wind_speed": "m/s",
+    "rainfall": "mm"
+  },
+  "rows_received": 0
+}
