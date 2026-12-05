@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://api.ecowitt.net/api/v3/device/callbacks",
+  "station_id": "langendorf-25b",
+  "fetched_utc": "2026-12-05T00:35:41Z",
+  "sha256": "33bc180fc437b4fb297cbdca9e4e866664867ac40ec471b75b736c610cd486f0",
+  "raw_file": "raw/2026/12/05/20261205T003541736730Z-33bc180fc437.callbacks.json"
+}

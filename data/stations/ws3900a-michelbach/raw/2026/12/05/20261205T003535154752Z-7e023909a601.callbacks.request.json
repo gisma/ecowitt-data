@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://api.ecowitt.net/api/v3/device/callbacks",
+  "station_id": "ws3900a-michelbach",
+  "fetched_utc": "2026-12-05T00:35:35Z",
+  "sha256": "7e023909a601d46944a1656e1e851a26d89b41b7d63001ee0155cff3d23df79a",
+  "raw_file": "raw/2026/12/05/20261205T003535154752Z-7e023909a601.callbacks.json"
+}
